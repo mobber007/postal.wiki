@@ -1,5 +1,3 @@
-Quick Install
-Adam Cooke edited this page on May 16, 2017 · 4 revisions
 To get up and running quickly, you can follow these steps. You'll have a basic Postal installation ready to go in in less than 10 minutes.
 
 Provision a new server running Ubuntu 16.04 LTS. This can be from any provider. We use Digital Ocean for testing.

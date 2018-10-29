@@ -9,7 +9,11 @@ Login to your new server as root and run the following command to install Postal
 Secure with Lent's Encrypt
 
 `sudo add-apt-repository ppa:certbot/certbot`
+
+sudo apt-get update
+
 `sudo apt install python-certbot-nginx`
+
 `sudo nano /etc/nginx/sites-available/default`
 `...
 server_name example.com;
@@ -18,8 +22,14 @@ server_name example.com;
 `sudo systemctl reload nginx`
 `sudo certbot --nginx -d example.com`
 
+***
+
 Create a new user for you to login with:
+
+***
+
 `postal make-user`
+
 Access your Postal installation in a web browser. You'll start with an SSL warning because the certificate isn't valid but you can fix that later.
 
 You should also be able to access the SMTP server on port 25.

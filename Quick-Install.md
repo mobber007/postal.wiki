@@ -7,15 +7,15 @@ Login to your new server as root and run the following command to install Postal
 `curl https://raw.githubusercontent.com/mobber007/postal/master/script/install/ubuntu1604.sh | sh`
 
 Secure with Lent's Encrypt
-`sudo add-apt-repository ppa:certbot/certbot
-sudo apt install python-certbot-nginx
-sudo nano /etc/nginx/sites-available/default
-...
+`sudo add-apt-repository ppa:certbot/certbot`
+`sudo apt install python-certbot-nginx`
+`sudo nano /etc/nginx/sites-available/default`
+`...
 server_name example.com;
-...
-sudo nginx -t
-sudo systemctl reload nginx
-sudo certbot --nginx -d example.com`
+...`
+`sudo nginx -t`
+`sudo systemctl reload nginx`
+`sudo certbot --nginx -d example.com`
 
 Create a new user for you to login with:
 `postal make-user`

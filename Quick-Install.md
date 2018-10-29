@@ -10,7 +10,7 @@ Secure with Lent's Encrypt
 
 `sudo add-apt-repository ppa:certbot/certbot`
 
-sudo apt-get update
+`sudo apt-get update`
 
 `sudo apt install python-certbot-nginx`
 

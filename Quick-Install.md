@@ -15,18 +15,18 @@ sudo apt-get update
 `sudo apt install python-certbot-nginx`
 
 `sudo nano /etc/nginx/sites-available/default`
+
 `...
 server_name example.com;
 ...`
+
 `sudo nginx -t`
+
 `sudo systemctl reload nginx`
+
 `sudo certbot --nginx -d example.com`
 
-***
-
 Create a new user for you to login with:
-
-***
 
 `postal make-user`
 
